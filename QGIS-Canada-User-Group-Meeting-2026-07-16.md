@@ -4,7 +4,6 @@
 
 # Meeting Location
 * runs in your browser, nothing to install: goto https://meet.osgeo.org/QGISCanada
-* alternatively, connect on your phone with the "Jitsi Meet" app on Android/iOS & join the "QGISCanada" room
 
 # Meeting Agenda
 * Kick-off the user group
