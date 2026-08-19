@@ -8,7 +8,7 @@
 # Meeting Agenda
 * review non-profit registration steps
 * review requirements to become official User Group
-  * QGIS Admin has reviewed our materials so far, and recommends:
+  * QGIS Admin has reviewed our materials so far, and gave feedback:
     * they will recommend our group for approval, at next QGIS PSC meeting on 1st September
       * important to make this deadline, as community voting members are only added once per year
     * but we are missing:
