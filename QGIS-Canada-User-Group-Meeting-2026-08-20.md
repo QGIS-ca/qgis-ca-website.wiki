@@ -12,6 +12,6 @@
 
 # Minutes
 * Attendance
-  * 
+  * ...
 * Discussion Topics
-  * 
+  * ...
