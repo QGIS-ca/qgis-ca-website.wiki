@@ -13,4 +13,9 @@
 * next steps
 
 # Minutes
-* 
+* Attendance
+  * Kalen Martens
+  * Camilo Perez
+  * Maxime Theriault
+  * Rodolphe Gonzales
+  * Jeff McKenna
