@@ -1,4 +1,4 @@
-Welcome to the [QGIS Canada](https://qgis.ca) User group wiki, a useful place for members of the group to share (meeting agendas, minutes, etc). The [[basic-writing-and-formatting-syntax|https://docs.github.com/en/github/writing-on-github/basic-writing-and-formatting-syntax]] page is a helpful guide.
+Welcome to the [QGIS Canada](https://qgis.ca) User group wiki, a useful place for members of the group to share (meeting agendas, minutes, event planning, etc). The [[basic-writing-and-formatting-syntax|https://docs.github.com/en/github/writing-on-github/basic-writing-and-formatting-syntax]] page is a helpful guide.
 
 
 ## Meetings
