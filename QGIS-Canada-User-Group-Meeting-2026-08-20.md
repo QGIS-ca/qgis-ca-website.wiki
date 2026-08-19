@@ -12,7 +12,8 @@
     * they will recommend our group for approval, at next QGIS PSC meeting on 1st September
       * important to make this deadline, as community voting members are only added once per year
     * but we are missing:
-      * An easy way for the public to contact the group, without going through any sign-up process or platform - a generic email address is fine. _**UPDATE: info@qgis.ca created**_
+      * An easy way for the public to contact the group, without going through any sign-up process or platform - a generic email address is fine.
+        * _**UPDATE: info@qgis.ca created**_ (forwards to Camilo & Jeff)
       * A brief overview of the founding members, a short bio or LinkedIn are enough
         * the PSC needs to see is that the group as a whole is independent from any single commercial organization and the founding members are active in QGIS
       * also need to see evidence of a democratic structure and accountability systems, but if you go for the non-profit option, it will be set up by default
