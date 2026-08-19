@@ -26,7 +26,8 @@
   * required to create a Board of directors & by-laws
   * What type of memberships we will offer
   * possible QGIS day conference (17 November) at UQAM (POSTGIS day?)
-  * Press conference
+  * possible goal to become a Sustaining Member of QGIS.ORG
+  * importance of having a Voting member for QGIS.ORG (decisions/grants/Board slots)
   * requirement for non-profits to have “Directors and Officers Liability” insurance (usually around $1,200 CAD per year)
   * French translation (referring to importance of [qgis.ca](https://qgis.ca/) being bilingual)
   * GitHub repo: for changes to the website source code please create a pull request to https://github.com/QGIS-ca/qgis-ca-website
