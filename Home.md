@@ -2,5 +2,5 @@ Welcome to the [QGIS Canada](https://qgis.ca) User group wiki, a useful place fo
 
 
 ## Meetings
-* [User Group meeting 2026-08-20](Canada-User-Group-Meeting-2026-08-20)
-* [User Group meeting 2026-07-16](Canada-User-Group-Meeting-2026-07-16)
+* [User Group meeting 2026-08-20](QGIS-Canada-User-Group-Meeting-2026-08-20)
+* [User Group meeting 2026-07-16](QGIS-Canada-User-Group-Meeting-2026-07-16)
