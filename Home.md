@@ -1,1 +1,6 @@
 Welcome to the [QGIS Canada](https://qgis.ca) User group wiki, a useful place for members of the group to share (meeting agendas, minutes, etc). The [[basic-writing-and-formatting-syntax|https://docs.github.com/en/github/writing-on-github/basic-writing-and-formatting-syntax]] page is a helpful guide.
+
+
+## Meetings
+* [User Group meeting 2026-08-20](Canada-User-Group-Meeting-2026-08-20)
+* [User Group meeting 2026-07-16](Canada-User-Group-Meeting-2026-07-16)
