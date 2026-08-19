@@ -10,7 +10,7 @@
 * review requirements to become official User Group
   * QGIS Admin has reviewed our materials so far, and gave feedback:
     * they will recommend our group for approval, at next QGIS PSC meeting on 1st September
-      * important to make this deadline, as community voting members are only added once per year
+      * it is important for us to make this deadline, as community voting members are only added once per year
     * but we are missing:
       * An easy way for the public to contact the group, without going through any sign-up process or platform - a generic email address is fine.
         * _**UPDATE:**_ `info@qgis.ca` created (forwards to Camilo & Jeff)
