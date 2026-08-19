@@ -32,4 +32,4 @@
   * French translation (referring to importance of [qgis.ca](https://qgis.ca/) being bilingual)
   * GitHub repo: for changes to the website source code please create a pull request to https://github.com/QGIS-ca/qgis-ca-website
   * use of [Discourse](https://discourse.osgeo.org/c/qgis/qgis-ca/77) for discussions ( & how to get email notifications)
-  * Next meeting on Thursday 20th at 10 h (heure du Pacifique), 13 h (heure de l’Est) et 14 h (heure de l’Atlantique)
+  * Next meeting on Thursday August 20th at 10 h (heure du Pacifique), 13 h (heure de l’Est) et 14 h (heure de l’Atlantique)
