@@ -19,3 +19,16 @@
   * Maxime Theriault
   * Rodolphe Gonzales
   * Jeff McKenna
+* Discussion Topics
+  * Welcome everybody
+  * Guests self introductions
+  * Type of entity and register as a non profit
+  * Board of directors
+  * What type of memberships we will offer
+  * QGIS day conference (17 November) at UQAM (POSTGIS day?)
+  * Press conference
+  * Insurances for board of directors
+  * French translation
+  * Github repo quick addition
+  * Discourse ( how to get notifications)
+  * Next meeting on Thursday 20th at 10 h (heure du Pacifique), 13 h (heure de l’Est) et 14 h (heure de l’Atlantique)
