@@ -7,6 +7,10 @@
   * runs in your browser, nothing to install
 
 # Meeting Agenda
+* Kick-off the user group
+* introductions
+* set goals
+* next steps
 
 # Minutes
 * 
