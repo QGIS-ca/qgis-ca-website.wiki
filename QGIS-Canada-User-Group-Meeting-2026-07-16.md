@@ -3,9 +3,8 @@
 * 1 hour in length
 
 # Meeting Location
-* https://meet.osgeo.org/QGISCanada
-  * runs in your browser, nothing to install
-  * alternatively, connect on your phone with the "Jitsi Meet" app on Android/iOS & join the "QGISCanada" room
+* runs in your browser, nothing to install: goto https://meet.osgeo.org/QGISCanada
+* alternatively, connect on your phone with the "Jitsi Meet" app on Android/iOS & join the "QGISCanada" room
 
 # Meeting Agenda
 * Kick-off the user group
