@@ -30,7 +30,7 @@
   * next steps to become official User Group
     * QGIS Admin contacted jmckenna
       * Admin will be proposing our user group to QGIS PSC (Project Steering Committee) on 1st September
-    * must send bio (focused on QGIS) & LinkedIn to jmckenna
+      * must send bio (focused on QGIS) & LinkedIn to jmckenna
   * improving demographics of group / future Board of Directors
   * non-profit registration steps
     * by-laws requirement
