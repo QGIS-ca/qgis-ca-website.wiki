@@ -19,6 +19,7 @@
       * also need to see evidence of a democratic structure and accountability systems, but if you go for the non-profit option, it will be set up by default
         * jmckenna asked for clarification on how far along the process of non-profit registration do we need to be, before we can ask for approval
           * response: _Having a non-profit set up is generally recommended, but it is not a strict requirement; it only becomes relevant once you start collecting membership fees or handling donations. The fact that you are working towards it and holding meetings should be enough to show that you are setting up a democratic structure. Approvals are always at the PSC's discretion, of course, but it should be ok._
+* _add your agenda item here_
 
 # Minutes
 * Attendance
