@@ -39,4 +39,8 @@
       * individual chapters (?)
     * must register a name for group
       * Maxime: "QGIS Canada" (it is bilingual!)
-  * ...
+  * possible first event in November (for GIS Day)
+    * Rodolphe to research possibility of hosting
+  * Facebook champion to share our news?
+    * other social media outlets???
+  * Next meeting: 17 September
