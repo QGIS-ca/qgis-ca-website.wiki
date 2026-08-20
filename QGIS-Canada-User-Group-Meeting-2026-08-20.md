@@ -25,5 +25,12 @@
 * Attendance
   * ...
 * Discussion Topics
+  * next steps to become official User Group
+    * must send bio & LinkedIn to jmckenna
   * improving demographics of group / future Board of Directors
+  * non-profit registration steps
+    * by-laws requirement
+    * requirement to have an Annual General Meeting
+    * can register at Federal level, and possibly register in each province (?)
+    * 
   * ...
