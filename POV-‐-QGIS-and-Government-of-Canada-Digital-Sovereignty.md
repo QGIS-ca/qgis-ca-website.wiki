@@ -4,7 +4,7 @@ QGIS might have an important role in this effort as currently only one major com
  
 Our QGIS users group should leverage current developments to analyse the situation (ex. procurement expenditure), then figure out a goal that could give us arguments to push for an Open Source approach to the benefit of our country by empowering our digital sovereignty. 
 
-Investing in local Open Source development would be the most sustainable investment. 
+Develop the idea of investing in local Open Source development would be the most sustainable solution.
 
 Links:
 * [What is digital sovereignty](https://www.canada.ca/en/shared-services/services/digital-sovereignty.html)
