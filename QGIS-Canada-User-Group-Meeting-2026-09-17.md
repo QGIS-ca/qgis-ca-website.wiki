@@ -7,6 +7,7 @@
 
 # Meeting Agenda
 * official User Group proposal status
+  * tentative intro of group at next QGIS Open Day event [Sept 25](https://github.com/qgis/QGIS/wiki/QOD-September-2026)
 * review non-profit registration steps
 * preparation for QGIS/GIS day conference?
 * importance of promoting QGIS as part of the current Canadian technological governance effort (Open discussion)
