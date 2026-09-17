@@ -8,6 +8,7 @@
 # Meeting Agenda
 * official User Group proposal status
 * review non-profit registration steps
+* preparation for QGIS/GIS day conference?
 * _add your agenda item here_
 
 # Minutes
