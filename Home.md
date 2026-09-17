@@ -9,3 +9,6 @@ Welcome to the [QGIS Canada](https://qgis.ca) User group wiki, a useful place fo
 
 ## Conferences
 * [QGIS Conference as part of GIS Day at UQÀM (French)](https://github.com/QGIS-ca/qgis-ca-website/wiki/Conf%C3%A9rence-QGIS-dans-le-cadre-de-la-Journ%C3%A9e-SIG-%C3%A0-l%E2%80%99UQ%C3%80M-(en-fran%C3%A7ais))
+
+## Open Discussion
+* [Thoughts on Canadian Digital Sovereignty](url)
