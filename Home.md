@@ -8,3 +8,4 @@ Welcome to the [QGIS Canada](https://qgis.ca) User group wiki, a useful place fo
 
 
 ## Conferences
+* [GIS Day at UQÀM (French)](https://github.com/QGIS-ca/qgis-ca-website.wiki.git)
