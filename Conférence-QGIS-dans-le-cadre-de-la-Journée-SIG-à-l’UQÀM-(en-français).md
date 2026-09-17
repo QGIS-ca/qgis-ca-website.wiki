@@ -1,1 +1,1 @@
-Voici la page où nous allons poster des information concernant la première conférence QGIS au Canada qui se déroulera à l'UQÀM à une date non precise.
+Voici la page où nous allons poster des informations concernant la première conférence QGIS au Québec et au Canada qui se déroulera à l'UQÀM à une date non precisée.
