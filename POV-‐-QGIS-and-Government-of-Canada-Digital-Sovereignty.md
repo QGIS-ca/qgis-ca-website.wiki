@@ -12,4 +12,4 @@ Links:
 
 The last link in particular highlights the fact that "Law and policy applicable to the GC may require that the acquisition of software, software servicing or professional services relating to software be competed through an invitation to suppliers calling for the tender of the goods or services. However, where software can be acquired for free and alone, without any compulsory fees for manuals, media or services, and the Business Requirement substantiates the acquisition of OSS instead of Proprietary Software, the acquisition of such software through download or otherwise without a call for tenders may be possible."
 
-So why QGIS is not in the table during the tender of the software is done. Why procurement doesn't ask for a complete evaluation of requirements during the process?
+So why QGIS is not in the table when a tender of GIS software acquisition is written?. Why government procurement doesn't ask for a complete evaluation of requirements during the process?
