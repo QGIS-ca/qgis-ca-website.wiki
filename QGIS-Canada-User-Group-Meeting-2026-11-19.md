@@ -8,7 +8,7 @@
 # Meeting Agenda
 * happy [PostGIS Day](https://postgisday.rocks/)!
 * nominations for Board of QGIS Canada
-* next meeting plans (speaker?)
+* next meeting plans (guest speaker?)
 * _add your agenda item here_
 
 # Minutes
