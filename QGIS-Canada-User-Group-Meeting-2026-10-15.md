@@ -9,6 +9,7 @@
 * official User Group proposal status
 * review non-profit registration steps
 * preparation for QGIS/GIS day conference at UQÀM
+* timeline
 * _add your agenda item here_
 
 # Minutes
