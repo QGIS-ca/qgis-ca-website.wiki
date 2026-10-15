@@ -1,1 +1,1 @@
-![QGIS Canada logo](https://qgis.ca/images/qgis-ca.png)
+![QGIS Canada logo](https://qgis.ca/images/qgis-ca-icon128.png)
