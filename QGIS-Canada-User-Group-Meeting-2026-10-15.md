@@ -10,6 +10,7 @@
 * review non-profit registration steps
 * preparation for QGIS/GIS day conference at UQÀM
 * timeline
+* members
 * _add your agenda item here_
 
 # Minutes
