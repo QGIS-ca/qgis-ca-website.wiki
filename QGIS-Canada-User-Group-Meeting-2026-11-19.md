@@ -6,11 +6,9 @@
 * runs in your browser, nothing to install: goto https://meet.osgeo.org/QGISCanada
 
 # Meeting Agenda
-* official User Group proposal status
-* review non-profit registration steps
-* preparation for QGIS/GIS day conference at UQÀM
-* timeline
-* members
+* happy [PostGIS Day](https://postgisday.rocks/)!
+* nominations for Board of QGIS Canada
+* next meeting plans (speaker?)
 * _add your agenda item here_
 
 # Minutes
