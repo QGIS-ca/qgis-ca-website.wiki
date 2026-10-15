@@ -1,1 +1,1 @@
- thanks for promoting QGIS in 🇨🇦 1
+ thanks for promoting QGIS in 🇨🇦 !
