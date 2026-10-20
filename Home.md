@@ -18,5 +18,8 @@ Welcome to the [QGIS Canada](https://qgis.ca) User group wiki, a useful place fo
 * Camilo Pérez Arrau
 * Rodolphe Gonzalès
 
+## Not-for-profit corporations
+
+
 ## Open Discussion
 * [Thoughts on Canadian Digital Sovereignty](https://github.com/QGIS-ca/qgis-ca-website/wiki/POV-%E2%80%90-QGIS-and-Government-of-Canada-Digital-Sovereignty)
