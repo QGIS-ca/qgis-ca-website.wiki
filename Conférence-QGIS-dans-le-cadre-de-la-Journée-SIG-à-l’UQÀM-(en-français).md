@@ -3,6 +3,7 @@ Voici la page où nous allons poster des informations concernant la première co
 ### Programme
 
 ***
+### Date: La première édition canadienne du QGIS Day aura lieu dans la matinée du 17 novembre à l’UQÀM. 
 
 | Heure | Conférence | Présentateur | État | Contenu |
 | :--- | :--- | :--- | :--- | :--- |
