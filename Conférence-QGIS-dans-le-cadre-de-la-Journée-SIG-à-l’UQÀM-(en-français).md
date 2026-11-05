@@ -13,5 +13,3 @@ Voici la page où nous allons poster des informations concernant la première co
 | 9h00 | Conférence d’ouverture QGIS groupe canadien<br>1. Mots de bienvenue<br>2. “La motivation derrière le groupe d'utilisateurs QGIS du Canada” | Camilo Pérez Arrau | CONFIRMÉ | Camilo va présenter l’origine de notre groupe QGIS, de son importance et du rôle qui peut jouer dans le monde de la géomatique canadienne (souveraineté des données et numérique). |
 | 10h00 | “FOSS4G and You” | Jeff McKenna | CONFIRMÉ | Jeff va nous parler de son longue expérience dans le monde du FOSS4G. |
 | 11h00 | “QField - Pour qui ? Pour quoi ? Comment ? et Combien” | Maxime Thériault| CONFIRMÉ | Maxime va nous montrer une étude de cas avec Qfield. |
-
-Basé sur le document [Shared Document Google Drive](https://docs.google.com/document/d/1YjexjSOk1H-aX_bFOLQJ28_dVZdUxqzaYw7eK-KAvb0/edit?usp=sharing)
