@@ -1,4 +1,4 @@
-Voici la page où nous allons poster des informations concernant la première conférence QGIS au Québec et au Canada qui se déroulera à l'UQÀM à une date non precisée.
+Voici la page où nous allons poster des informations concernant la première conférence QGIS au Québec et au Canada qui se déroulera à l'UQÀM le 17 Novembre 2026.
 
 ### Programme
 
