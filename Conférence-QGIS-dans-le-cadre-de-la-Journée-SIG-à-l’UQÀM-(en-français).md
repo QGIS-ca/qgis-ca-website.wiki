@@ -63,7 +63,7 @@ Whether you are a student, researcher, geomatics professional or simply curious,
 
 ---
 
-Voici la version courte pour LinkedIn:
+### Voici la version courte pour LinkedIn:
 
 ---
 
