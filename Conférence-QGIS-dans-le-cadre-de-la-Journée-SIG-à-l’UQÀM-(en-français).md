@@ -8,7 +8,7 @@ La première édition canadienne du QGIS Day aura lieu dans la matinée du 17 no
 ### Lieu physique: 
 La participation en personne sera au local D-R200 au pavillon Athanase-David de l'UQAM (1430, rue Saint-Denis H2X 3J8).
 ### Participation virtuelle: 
-[Vidéoconférence](https://meet.jit.si/QGISCanadaConferenceMontreal2026)
+Voici le lien : [Vidéoconférence](https://meet.jit.si/QGISCanadaConferenceMontreal2026)
 ### Inscriptions: à déterminer...
 
 | Heure | Conférence | Présentateur | État | Contenu |
