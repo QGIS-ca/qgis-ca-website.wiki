@@ -15,10 +15,10 @@ Voici le lien : [Vidéoconférence](https://meet.jit.si/QGISCanadaConferenceMont
 ***
 | Heure | Conférence | Présentateur | État | Contenu |
 | :--- | :--- | :--- | :--- | :--- |
-| 9h00 | Conférence d’ouverture QGIS groupe canadien<br>1. Mots de bienvenue<br>2. “La motivation derrière le groupe d'utilisateurs QGIS du Canada” | Camilo Pérez Arrau | CONFIRMÉ | Camilo va présenter l’origine du groupe QGIS Canada, de son importance stratégique et du rôle qui peut jouer dans le monde de la géomatique canadienne incluant la souveraineté des données et numérique. |
-| 9h30 | “FOSS4G and You” | Jeff McKenna | CONFIRMÉ | Jeff va nous parler de sa longue expérience dans le monde du FOSS4G. |
-| 10h00 | “La géomatique open source au service du secteur public québécois” | Guillaume Limbach | CONFIRMÉ | 🔹 Découverte d’un environnement géomatique complet reposant sur QGIS, PostgreSQL/PostGIS, GeoServer et GeoNode.🔹 Réflexion sur les enjeux de souveraineté numérique, de maîtrise des coûts et de valorisation des données.🔹 Démonstrations concrètes à travers plusieurs cas d’usage : gestion des actifs municipaux, services de secours et aménagement du territoire (OGAT).|
-| 11h00 | “QField - Pour qui ? Pour quoi ? Comment ? et Combien” | Maxime Thériault| CONFIRMÉ | Maxime va nous montrer une étude de cas avec Qfield. |
+| 9h00 | Conférence d’ouverture QGIS groupe canadien<br>1. Mots de bienvenue<br>2. “La motivation derrière le groupe d'utilisateurs QGIS du Canada” | Camilo Pérez Arrau - Geographical Data Advisor - Director AustralGIS Inc| CONFIRMÉ | Camilo va présenter l’origine du groupe QGIS Canada, de son importance stratégique et du rôle qui peut jouer dans le monde de la géomatique canadienne incluant la souveraineté des données et numérique. |
+| 9h30 | “FOSS4G and You” | Jeff McKenna - Co-founder of FOSS4G, Director of GatewayGeo| CONFIRMÉ | Jeff va nous parler de sa longue expérience dans le monde du FOSS4G. |
+| 10h00 | “La géomatique open source au service du secteur public québécois” | Guillaume Limbach - Spécialiste en géomatique - QGIS, PostgreSQL, GeoServer, GeoNode & solutions cartographiques open source - CELERTECH| CONFIRMÉ | 🔹 Découverte d’un environnement géomatique complet reposant sur QGIS, PostgreSQL/PostGIS, GeoServer et GeoNode.🔹 Réflexion sur les enjeux de souveraineté numérique, de maîtrise des coûts et de valorisation des données.🔹 Démonstrations concrètes à travers plusieurs cas d’usage : gestion des actifs municipaux, services de secours et aménagement du territoire (OGAT).|
+| 11h00 | “QField - Pour qui ? Pour quoi ? Comment ? et Combien” | Maxime Thériault - Biologiste, Spécialiste en géomatique (QGIS) et Formateur engagé.| CONFIRMÉ | Maxime va nous montrer une étude de cas avec Qfield. |
 
 
 ---
