@@ -100,4 +100,3 @@ Come discover the QGIS ecosystem and connect with an active and engaged communit
 
 ---
 
-Souhaitez-vous que j'ajuste également la section « Inscriptions : à déterminer... » du programme pour y intégrer le lien d'inscription Zoom ?
