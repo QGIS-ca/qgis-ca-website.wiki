@@ -18,7 +18,6 @@ Voici le lien : [Vidéoconférence](https://meet.jit.si/QGISCanadaConferenceMont
 | 10h00 | “La géomatique open source au service du secteur public québécois” | Guillaume Limbach | CONFIRMÉ | 🔹 Découverte d’un environnement géomatique complet reposant sur QGIS, PostgreSQL/PostGIS, GeoServer et GeoNode.🔹 Réflexion sur les enjeux de souveraineté numérique, de maîtrise des coûts et de valorisation des données.🔹 Démonstrations concrètes à travers plusieurs cas d’usage : gestion des actifs municipaux, services de secours et aménagement du territoire (OGAT).|
 | 11h00 | “QField - Pour qui ? Pour quoi ? Comment ? et Combien” | Maxime Thériault| CONFIRMÉ | Maxime va nous montrer une étude de cas avec Qfield. |
 
-Voici la version initiale, avec le markup Markdown :
 
 ---
 
