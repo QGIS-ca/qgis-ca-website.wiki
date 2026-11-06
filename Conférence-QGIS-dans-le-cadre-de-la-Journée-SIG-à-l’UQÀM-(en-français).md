@@ -25,6 +25,8 @@ Voici le lien : [Vidéoconférence](https://meet.jit.si/QGISCanadaConferenceMont
 ### Voici les annonces pour la diffusion:
 
 ---
+![Affiche français](url)
+![Poster English](images/affiche_quartier_latin_craie_jour_vivant_logo_brut_legal_300ppp_texte_en.png)
 
 ## Version française
 
