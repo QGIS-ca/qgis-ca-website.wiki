@@ -6,12 +6,6 @@ La participation en personne aura lieu au **local D-R200 du pavillon Athanase-Da
 
 ---
 
-### Date: 
-La première édition canadienne du QGIS Day aura lieu dans la matinée du 17 novembre à l’UQÀM à partir de 9h00. 
-### Lieu physique: 
-La participation en personne sera au local D-R200 au pavillon Athanase-David de l'UQAM (1430, rue Saint-Denis H2X 3J8).
-### Participation virtuelle via Zoom:
-Inscrivez-vous ici pour recevoir le lien de connexion : [Se registrer avec Zoom](https://www.canvaqr.com/RGW_Pk2pHs)
 ### Programme
 
 ***
