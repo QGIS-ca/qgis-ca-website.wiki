@@ -14,7 +14,7 @@ La participation en personne aura lieu au **local D-R200 du pavillon Athanase-Da
 | 9h00 | Conférence d’ouverture QGIS groupe canadien<br>1. Mots de bienvenue<br>2. “La motivation derrière le groupe d'utilisateurs QGIS du Canada” | Camilo Pérez Arrau : Geographical Data Advisor - Director AustralGIS Inc| CONFIRMÉ | Camilo va présenter l’origine du groupe QGIS Canada, de son importance stratégique et du rôle qui peut jouer dans le monde de la géomatique canadienne incluant la souveraineté des données et numérique. |
 | 9h30 | “FOSS4G and You” | Jeff McKenna : Co-founder of FOSS4G, Director of GatewayGeo| CONFIRMÉ | Jeff va nous parler de sa longue expérience dans le monde du FOSS4G. |
 | 10h00 | “La géomatique open source au service du secteur public québécois” | Guillaume Limbach : Spécialiste en géomatique - QGIS, PostgreSQL, GeoServer, GeoNode & solutions cartographiques open source - CELERTECH| CONFIRMÉ | 🔹 Découverte d’un environnement géomatique complet reposant sur QGIS, PostgreSQL/PostGIS, GeoServer et GeoNode.🔹 Réflexion sur les enjeux de souveraineté numérique, de maîtrise des coûts et de valorisation des données.🔹 Démonstrations concrètes à travers plusieurs cas d’usage : gestion des actifs municipaux, services de secours et aménagement du territoire (OGAT).|
-| 11h00 | “QField - Pour qui ? Pour quoi ? Comment ? et Combien” | Maxime Thériault : Biologiste, Spécialiste en géomatique (QGIS) et Formateur engagé.| CONFIRMÉ | Maxime va nous montrer une étude de cas avec Qfield. |
+| 11h00 | “QField - Pour qui ? Pour quoi ? Comment ? et Combien ?” | Maxime Thériault : Biologiste, Spécialiste en géomatique (QGIS) et Formateur engagé.| CONFIRMÉ | Maxime va passer à travers une étude de cas avec Qfield. |
 
 
 ---
@@ -42,7 +42,7 @@ Au programme de cette matinée riche en échanges :
 - **9h00** – Conférence d'ouverture par **Camilo Pérez Arrau**, qui présentera la motivation et l'importance stratégique du groupe d'utilisateurs QGIS du Canada, notamment en matière de souveraineté des données et numérique ;
 - **9h30** – **« FOSS4G and You »** par **Jeff McKenna**, qui partagera sa longue expérience du monde du FOSS4G ;
 - **10h00** – **« La géomatique open source au service du secteur public québécois »** par **Guillaume Limbach**, avec des démonstrations concrètes autour de QGIS, PostgreSQL/PostGIS, GeoServer et GeoNode ;
-- **11h00** – **« QField – Pour qui ? Pour quoi ? Comment ? et Combien »** par **Maxime Thériault**, à travers une étude de cas.
+- **11h00** – **« QField – Pour qui ? Pour quoi ? Comment ? et Combien ?»** par **Maxime Thériault**, à travers une étude de cas.
 
 Que vous soyez étudiant, chercheur, professionnel en géomatique ou simplement curieux, venez découvrir l'écosystème QGIS et échanger avec une communauté active et engagée. Merci de contribuer à promouvoir QGIS au Canada !
 
@@ -60,7 +60,7 @@ Program for this morning full of exchanges:
 - **9:00 AM** – Opening talk by **Camilo Pérez Arrau**, presenting the motivation and strategic importance of the QGIS Canada user group, particularly regarding data and digital sovereignty;
 - **9:30 AM** – **"FOSS4G and You"** by **Jeff McKenna**, sharing his long experience in the FOSS4G world;
 - **10:00 AM** – **"Open source geomatics for the Quebec public sector"** by **Guillaume Limbach**, with concrete demonstrations around QGIS, PostgreSQL/PostGIS, GeoServer and GeoNode;
-- **11:00 AM** – **"QField – For whom? For what? How? And how much"** by **Maxime Thériault**, through a case study.
+- **11:00 AM** – **"QField – For whom? For what? How? And how much ?"** by **Maxime Thériault**, through a case study.
 
 Whether you are a student, researcher, geomatics professional or simply curious, come discover the QGIS ecosystem and connect with an active and engaged community. Thank you for helping promote QGIS in Canada!
 
