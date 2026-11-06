@@ -20,12 +20,17 @@ Voici le lien : [Vidéoconférence](https://meet.jit.si/QGISCanadaConferenceMont
 
 
 ---
+Voici les deux versions avec « Introduction » remplacé par « Invitation » :
 
-**Introduction – Première conférence QGIS au Québec et au Canada**
+---
+
+## Version française
+
+**Invitation – Première conférence QGIS au Québec et au Canada**
 
 C'est avec une grande fierté que nous vous annonçons la tenue de la **première édition canadienne du QGIS Day**, qui se déroulera le **17 novembre 2026 dès 9h00** à l'**UQÀM**. Cet événement marque une étape importante pour la communauté géomatique francophone et canadienne, en réunissant utilisateurs, développeurs et passionnés de QGIS autour d'une même dynamique.
 
-La participation en personne aura lieu au **local D-R200 du pavillon Athanase-David** (1430, rue Saint-Denis, H2X 3J8), et une **participation virtuelle** sera également possible via vidéoconférence, afin de rendre l'événement accessible au plus grand nombre.
+La participation en personne aura lieu au **local D-R200 du pavillon Athanase-David** (1430, rue Saint-Denis, H2X 3J8), et une **participation virtuelle** sera également possible via vidéoconférence : [https://meet.jit.si/QGISCanadaConferenceMontreal2026](https://meet.jit.si/QGISCanadaConferenceMontreal2026), afin de rendre l'événement accessible au plus grand nombre.
 
 Au programme de cette matinée riche en échanges :
 - **9h00** – Conférence d'ouverture par **Camilo Pérez Arrau**, qui présentera la motivation et l'importance stratégique du groupe d'utilisateurs QGIS du Canada, notamment en matière de souveraineté des données et numérique ;
@@ -36,3 +41,56 @@ Au programme de cette matinée riche en échanges :
 Que vous soyez étudiant, chercheur, professionnel en géomatique ou simplement curieux, venez découvrir l'écosystème QGIS et échanger avec une communauté active et engagée. Merci de contribuer à promouvoir QGIS au Canada !
 
 ---
+
+## English version
+
+**Invitation – First QGIS Conference in Quebec and Canada**
+
+We are proud to announce the **first Canadian edition of QGIS Day**, taking place on **November 17, 2026, starting at 9:00 AM** at **UQÀM**. This event marks an important milestone for the French-speaking and Canadian geomatics community, bringing together QGIS users, developers and enthusiasts around a shared dynamic.
+
+In-person participation will be held in **room D-R200 of the Athanase-David pavilion** (1430, rue Saint-Denis, H2X 3J8), and **virtual participation** will also be possible via videoconference: [https://meet.jit.si/QGISCanadaConferenceMontreal2026](https://meet.jit.si/QGISCanadaConferenceMontreal2026), making the event accessible to as many people as possible.
+
+Program for this morning full of exchanges:
+- **9:00 AM** – Opening talk by **Camilo Pérez Arrau**, presenting the motivation and strategic importance of the QGIS Canada user group, particularly regarding data and digital sovereignty;
+- **9:30 AM** – **"FOSS4G and You"** by **Jeff McKenna**, sharing his long experience in the FOSS4G world;
+- **10:00 AM** – **"Open source geomatics for the Quebec public sector"** by **Guillaume Limbach**, with concrete demonstrations around QGIS, PostgreSQL/PostGIS, GeoServer and GeoNode;
+- **11:00 AM** – **"QField – For whom? For what? How? And how much"** by **Maxime Thériault**, through a case study.
+
+Whether you are a student, researcher, geomatics professional or simply curious, come discover the QGIS ecosystem and connect with an active and engaged community. Thank you for helping promote QGIS in Canada! 🇨🇦
+
+
+---
+
+Voici la version courte pour LinkedIn, sans emojis ni caractères de type « IA » :
+
+---
+
+## Version courte LinkedIn – Français
+
+**Invitation – Première conférence QGIS au Québec et au Canada**
+
+Rejoignez-nous le 17 novembre 2026 dès 9h00 à l'UQÀM (local D-R200, pavillon Athanase-David) pour la première édition canadienne du QGIS Day.
+
+Au programme : Camilo Pérez Arrau, Jeff McKenna, Guillaume Limbach et Maxime Thériault.
+
+Participation virtuelle possible : https://meet.jit.si/QGISCanadaConferenceMontreal2026
+
+Venez découvrir l'écosystème QGIS et échanger avec une communauté active et engagée. Merci de contribuer à promouvoir QGIS au Canada.
+
+#QGIS #SIG #Géomatique #FOSS4G #OpenSource #UQÀM #Québec #Canada
+
+---
+
+## Short LinkedIn version – English
+
+**Invitation – First QGIS Conference in Quebec and Canada**
+
+Join us on November 17, 2026, starting at 9:00 AM at UQÀM (room D-R200, Athanase-David pavilion) for the first Canadian edition of QGIS Day.
+
+Speakers: Camilo Pérez Arrau, Jeff McKenna, Guillaume Limbach and Maxime Thériault.
+
+Virtual participation available: https://meet.jit.si/QGISCanadaConferenceMontreal2026
+
+Come discover the QGIS ecosystem and connect with an active and engaged community. Thank you for helping promote QGIS in Canada.
+
+#QGIS #GIS #Geomatics #FOSS4G #OpenSource #UQÀM #Quebec #Canada
