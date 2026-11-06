@@ -3,9 +3,12 @@ Voici la page où nous allons poster des informations concernant la première co
 ### Programme
 
 ***
-### Date: La première édition canadienne du QGIS Day aura lieu dans la matinée du 17 novembre à l’UQÀM. 
-### Lieu physique: La participation en personne sera au local D-R200 au pavillon Athanase-David de l'UQAM (1430, rue Saint-Denis H2X 3J8).
-### Participation virtuelle: à déterminer....
+### Date: 
+La première édition canadienne du QGIS Day aura lieu dans la matinée du 17 novembre à l’UQÀM. 
+### Lieu physique: 
+La participation en personne sera au local D-R200 au pavillon Athanase-David de l'UQAM (1430, rue Saint-Denis H2X 3J8).
+### Participation virtuelle: 
+[Vidéoconférence](https://meet.jit.si/QGISCanadaConferenceMontreal2026)
 ### Inscriptions: à déterminer...
 
 | Heure | Conférence | Présentateur | État | Contenu |
