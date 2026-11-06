@@ -20,7 +20,7 @@ Voici le lien : [Vidéoconférence](https://meet.jit.si/QGISCanadaConferenceMont
 
 
 ---
-Voici les deux versions avec « Introduction » remplacé par « Invitation » :
+### Voici les annonces pour la diffusion:
 
 ---
 
