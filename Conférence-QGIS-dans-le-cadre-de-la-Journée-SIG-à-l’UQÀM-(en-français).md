@@ -1,4 +1,6 @@
-Voici la page où nous allons poster des informations concernant la première conférence QGIS au Québec et au Canada qui se déroulera à l'UQÀM le 17 Novembre 2026.
+C'est avec une grande fierté que nous vous annonçons la tenue de la **première édition canadienne du QGIS Day**, qui se déroulera le **17 novembre 2026 dès 9h00** à l'**UQÀM**. Cet événement marque une étape importante pour la communauté géomatique francophone et canadienne, en réunissant utilisateurs, développeurs et passionnés de QGIS autour d'une même dynamique.
+
+La participation en personne aura lieu au **local D-R200 du pavillon Athanase-David** (1430, rue Saint-Denis, H2X 3J8), et une **participation virtuelle** sera également possible via vidéoconférence : [https://meet.jit.si/QGISCanadaConferenceMontreal2026](https://meet.jit.si/QGISCanadaConferenceMontreal2026), afin de rendre l'événement accessible au plus grand nombre.
 
 ### Date: 
 La première édition canadienne du QGIS Day aura lieu dans la matinée du 17 novembre à l’UQÀM à partir de 9h00. 
