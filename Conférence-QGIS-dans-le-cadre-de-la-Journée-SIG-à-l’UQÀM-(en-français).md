@@ -61,7 +61,7 @@ Whether you are a student, researcher, geomatics professional or simply curious,
 
 ---
 
-Voici la version courte pour LinkedIn, sans emojis ni caractères de type « IA » :
+Voici la version courte pour LinkedIn:
 
 ---
 
