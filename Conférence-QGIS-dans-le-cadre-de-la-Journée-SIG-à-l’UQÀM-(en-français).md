@@ -18,7 +18,7 @@ La participation en personne aura lieu au **local D-R200 du pavillon Athanase-Da
 
 
 ***
-## Matériel de Marketing et diddusion
+## Matériel de Marketing et diffusion
 
 
 ---
