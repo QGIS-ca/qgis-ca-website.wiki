@@ -22,7 +22,7 @@ La participation en personne aura lieu au **local D-R200 du pavillon Athanase-Da
 
 
 ---
-### Posters
+### Affiches - Posters
 
 ---
 ![Affiche français](https://github.com/QGIS-ca/qgis-ca-website/blob/b81b7792a143626a72714af889f30f84a5fb6623/images/affiche_quartier_latin_craie_jour_vivant_logo_brut_legal_300ppp_texte_fr.png)
