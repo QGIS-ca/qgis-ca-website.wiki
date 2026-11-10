@@ -25,8 +25,8 @@ La participation en personne aura lieu au **local D-R200 du pavillon Athanase-Da
 ### Affiches - Posters
 
 ---
-![Affiche français](https://github.com/QGIS-ca/qgis-ca-website/blob/b81b7792a143626a72714af889f30f84a5fb6623/images/affiche_quartier_latin_craie_jour_vivant_logo_brut_legal_300ppp_texte_fr.png)
-![Poster English](https://github.com/QGIS-ca/qgis-ca-website/blob/b81b7792a143626a72714af889f30f84a5fb6623/images/affiche_quartier_latin_craie_jour_vivant_logo_brut_legal_300ppp_texte_en.png)
+![Affiche français](https://github.com/QGIS-ca/qgis-ca-branding/blob/597505ccde7952a44e31bf55716933176dfc9594/conferences/montreal_17_11_2026/QGIS_Canada_rencontre_affiche_courriel_vertical_FR.jpg)
+![Poster English](https://github.com/QGIS-ca/qgis-ca-branding/blob/597505ccde7952a44e31bf55716933176dfc9594/conferences/montreal_17_11_2026/QGIS_Canada_meeting_affiche_courriel_vertical_EN.jpg)
 ---
 ## Annoncements
 ## Version française
