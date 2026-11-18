@@ -7,7 +7,10 @@
 
 # Meeting Agenda
 * happy [PostGIS Day](https://postgisday.rocks/)!
-* nominations for Board of QGIS Canada
+* fisrt QGIS Canada conference
+* QGIS Canada user group definition (legal status, type of members, comittees, rules and values, list of members)
+* nominations for Board of QGIS Canada (diversity, responsibilities)
+* Overview of QGIS in Canada (who? where? what? why not?)
 * next meeting plans (guest speaker?)
 * _add your agenda item here_
 
