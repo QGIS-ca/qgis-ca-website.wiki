@@ -6,8 +6,8 @@
 * runs in your browser, nothing to install: goto https://meet.osgeo.org/QGISCanada
 
 # Meeting Agenda
+* UQAM event summary
 * happy [PostGIS Day](https://postgisday.rocks/)!
-* fisrt QGIS Canada conference
 * QGIS Canada user group definition (legal status, type of members, comittees, rules and values, list of members)
 * nominations for Board of QGIS Canada (diversity, responsibilities)
 * Overview of QGIS in Canada (who? where? what? why not?)
