@@ -1,5 +1,5 @@
 # Meeting time
-* 2026-11-19 @ 10am Pacific / 1pm Eastern / 2pm Atlantic ([time&date](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Canada+user+group+meeting&iso=20261120T17&p1=1440))
+* 2026-11-19 @ 10am Pacific / 1pm Eastern / 2pm Atlantic ([time&date](https://www.timeanddate.com/worldclock/fixedtime.html?msg=QGIS+Canada+user+group+meeting&iso=20261120T18&p1=1440))
 * 1 hour in length
 
 # Meeting Location
