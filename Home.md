@@ -22,12 +22,12 @@ Welcome to the [QGIS Canada](https://qgis.ca) User group wiki, a useful place fo
 ## Current members
 * Please add your name and location
 
-| Name | Location |
-|------|----------|
-|Jeff McKenna|Nova Scotia|
-|Maxime Thériault|Québec|
-|Camilo Pérez Arrau|Québec|
-|Rodolphe Gonzalès|Québec|
+| Name | Province | City !
+|------|----------|------|
+|Jeff McKenna|Nova Scotia|Lunenburg|
+|Maxime Thériault|Québec|Sherbrooke|
+|Camilo Pérez Arrau|Québec|Montréal|
+|Rodolphe Gonzalès|Québec|Montréal|
 
 
 ## Not-for-profit
