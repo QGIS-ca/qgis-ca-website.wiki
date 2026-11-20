@@ -24,10 +24,10 @@ Welcome to the [QGIS Canada](https://qgis.ca) User group wiki, a useful place fo
 
 | Name | Location |
 |------|----------|
-|  Jeff    |    McKenna      |
-|Maxime|Thériault|
-|Camilo|Pérez Arrau|
-|Rodolphe|Gonzalès|
+|Jeff McKenna|Nova Scotia|
+|Maxime Thériault|Québec|
+|Camilo Pérez Arrau|Québec|
+|Rodolphe Gonzalès|Québec|
 
 
 ## Not-for-profit
