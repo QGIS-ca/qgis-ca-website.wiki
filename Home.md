@@ -21,6 +21,7 @@ Welcome to the [QGIS Canada](https://qgis.ca) User group wiki, a useful place fo
 
 ## Current members
 * Please add your name and location
+
 | Name | Location |
 |------|----------|
 |      |          |
