@@ -22,7 +22,7 @@ Welcome to the [QGIS Canada](https://qgis.ca) User group wiki, a useful place fo
 ## Current members
 * Please add your name and location
 
-| Name | Province | City !
+| Name | Province | City |
 |------|----------|------|
 |Jeff McKenna|Nova Scotia|Lunenburg|
 |Maxime Thériault|Québec|Sherbrooke|
