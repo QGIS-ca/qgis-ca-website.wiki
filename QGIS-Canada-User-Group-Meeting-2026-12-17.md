@@ -3,12 +3,13 @@
 * 1 hour in length
 
 # Meeting Location
-* runs in your browser, nothing to install: goto https://meet.osgeo.org/QGISCanada
+* Runs in your browser, nothing to install: goto https://meet.osgeo.org/QGISCanada
 
 # Meeting Agenda
-* guest speaker (20minutes)
-* update on formal non-profit entity
-* next meeting plans (guest speaker?)
+* Guest speaker: We will have the honour of welcoming **Narcélio de Sá from QGIS Brasil**, who has accepted to share his experience and advice on a variety of topics, including community management, events, user engagement, and partnerships (40 minutes).
+* Update on formal non-profit entity
+* Next meeting plans
+* Year summary and new year wishes!
 * _add your agenda item here_
 
 # Minutes
