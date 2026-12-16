@@ -36,5 +36,8 @@ _This page is dedicated to track the creation of the Not-for-profit entity of "Q
       > 3. community member
       > 4. student member<br>
       > note: only the sustaining and corporate sponsor members have the right to vote
-
+* by-laws
+  * By-laws are adopted after the corporation comes into existence, typically at the first organizational meeting of the directors (or by written resolution).
+  * we are not required to file by-laws with the incorporation application.
+  * once adopted and confirmed by the members, by-laws must be filed with Corporations Canada within 12 months of that confirmation
 
