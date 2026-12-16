@@ -35,4 +35,4 @@
   * Facebook & Instagram
     * Erika Saavedra volunteer to lead
   
-  * Next meeting: 
+  * Next meeting: Thurs Dec 17
