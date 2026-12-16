@@ -33,8 +33,8 @@ _This page is dedicated to track the creation of the Not-for-profit entity of "Q
       > We are proposing Four membership classes:
       >  - sustaining member
       >  - professional member
-      > - community member
-      > - student member
+      >  - community member
+      >  - student member
       > note: only the sustaining and professional members have the right to vote
 
 
