@@ -1,6 +1,19 @@
 _This page is dedicated to track the creation of the Not-for-profit entity of "QGIS Canada"_
 
 ## Background help pages from Corporations Canada
+
 * [Not-for-profit corporations](https://ised-isde.canada.ca/site/corporations-canada/en/not-profit-corporations)
 * [Creating a not-for-profit corporation](https://ised-isde.canada.ca/site/corporations-canada/en/not-profit-corporations/creating-not-profit-corporation)
 * [Federal incorporation and Fees](https://ised-isde.canada.ca/site/corporations-canada/en/federal-incorporation)
+
+## Update as of 2026-12-17
+
+* request for incorporation of "QGIS Canada" (as a non-profit entity at Federal level) is now in draft
+* name search for "QGIS Canada" was filed on 2026-12-16
+  * required for incorporation
+  * Paid $13.80 CAD
+* Screen capture of status of registration:
+<img width="800" height="89" alt="status-2016-12-16" src="https://github.com/user-attachments/assets/b5e706b4-ffa3-4b9f-bfdb-7c56722fa9be" />
+
+
+
