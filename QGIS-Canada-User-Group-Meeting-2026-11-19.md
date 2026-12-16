@@ -22,6 +22,7 @@
     * timeline: aim for first part of 2027
     * diversity is important
     * aim for representation across all territories and provinces
+    * **ACTION:** Jeff to file name request for "QGIS Canada" and begin submission to become non-profit entity
   * potential committees
     * communication
     * education and training
@@ -31,12 +32,13 @@
   * sponsorship
     * Mike Fell wants to be a sponsor
   * Facebook & Instagram
-    * Erika Saavedra volunteer to lead
+    * **ACTION**: Erika Saavedra volunteer to setup FB and Instagram
   * discussion on need to setup online training modules
     * use Canadian data
     * use OpenStreetMap data
-    * Guillermo Gonzalez volunteered to help setup the modules
+    * **ACTION**: Guillermo Gonzalez volunteered to help setup the modules
   * next meeting ideas
     * maybe a guest speaker who has setup a regional QGIS user group before?
+      * **ACTION**: Camilo to ask QGIS Brazil
   
   * Next meeting: Thurs Dec 17
