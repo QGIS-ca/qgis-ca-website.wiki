@@ -1,4 +1,4 @@
-# Summary: This page is dedicated to the Not-for-profit corporations subject
+_This page is dedicated to track the creation of the Not-for-profit entity of "QGIS Canada"_
 
 ## Background help pages from Corporations Canada
 * [Not-for-profit corporations](https://ised-isde.canada.ca/site/corporations-canada/en/not-profit-corporations)
