@@ -13,8 +13,16 @@ _This page is dedicated to track the creation of the Not-for-profit entity of "Q
   * required for incorporation
   * Paid $13.80 CAD
 * once submitted, estimated processing time: **1 business day**
-* Screen capture of status of registration:
-<img width="800" height="89" alt="status-2016-12-16" src="https://github.com/user-attachments/assets/b5e706b4-ffa3-4b9f-bfdb-7c56722fa9be" />
-
+* Screen capture of status of registration
+  * <img width="800" height="89" alt="status-2016-12-16" src="https://github.com/user-attachments/assets/b5e706b4-ffa3-4b9f-bfdb-7c56722fa9be" />
+* remaining requirements before we can submit
+  * Name and postal address of initial Board of Directors<br>
+    * 1\. Jeff McKenna (NS)<br>
+      2\. Camilo Perez Arrau (QC) **missing address**<br>
+      3\. Maxime Theriault (QC)<br>
+      4\. Rodolphe Gonzales (QC) **missing address**<br>
+      5\. Courtney Edwards (BC)<br>
+      6\. Jared Cunningham (ON)<br>
+      7\. Eric Ortmayr (BC)<br>
 
 
