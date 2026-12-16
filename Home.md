@@ -34,4 +34,4 @@ Welcome to the [QGIS Canada](https://qgis.ca) User group wiki, a useful place fo
 * [[Not-for-profit Registration Notes|Not‐for‐profit-Registration-Notes]]
 
 ## Open Discussion
-* [Thoughts on Canadian Digital Sovereignty](https://github.com/QGIS-ca/qgis-ca-website/wiki/POV-%E2%80%90-QGIS-and-Government-of-Canada-Digital-Sovereignty)
+* [[Thoughts on Canadian Digital Sovereignty|POV-‐-QGIS-and-Government-of-Canada-Digital-Sovereignty]]
