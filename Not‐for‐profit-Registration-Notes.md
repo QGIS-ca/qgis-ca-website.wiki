@@ -31,10 +31,10 @@ _This page is dedicated to track the creation of the Not-for-profit entity of "Q
   * Decide on "Classes of Members"
     * I entered in the draft submission
       > We are proposing Four membership classes:
-      >  - sustaining member
-      >  - professional member
-      >  - community member
-      >  - student member
-      > note: only the sustaining and professional members have the right to vote
+      > 1. sustaining member
+      > 2. corporate sponsor member
+      > 3. community member
+      > 4. student member<br>
+      > note: only the sustaining and corporate sponsor members have the right to vote
 
 
