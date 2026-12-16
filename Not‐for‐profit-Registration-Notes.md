@@ -24,5 +24,9 @@ _This page is dedicated to track the creation of the Not-for-profit entity of "Q
       5\. Courtney Edwards (BC)<br>
       6\. Jared Cunningham (ON)<br>
       7\. Eric Ortmayr (BC)<br>
+  * Decide on Minimum and Maximum Number of Directors
+    * I entered in the draft submission
+      * min: 7
+      * max: 13
 
 
