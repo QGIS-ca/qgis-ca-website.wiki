@@ -26,7 +26,15 @@ _This page is dedicated to track the creation of the Not-for-profit entity of "Q
       7\. Eric Ortmayr (BC)<br>
   * Decide on Minimum and Maximum Number of Directors
     * I entered in the draft submission
-      * min: 7
-      * max: 13
+      > min: 7
+      > max: 13
+  * Decide on "Classes of Members"
+    * I entered in the draft submission
+      > We are proposing Four membership classes:
+      >  - sustaining member
+      >  - professional member
+      > - community member
+      > - student member
+      > *only the sustaining and professional members have the right to vote
 
 
