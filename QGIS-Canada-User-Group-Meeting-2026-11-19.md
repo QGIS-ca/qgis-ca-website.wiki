@@ -32,7 +32,7 @@
   * sponsorship
     * Mike Fell wants to be a sponsor
   * Facebook & Instagram
-    * **ACTION**: Erika Saavedra volunteer to setup FB and Instagram
+    * **ACTION**: Erika Saavedra volunteered to setup FB and Instagram
   * discussion on need to setup online training modules
     * use Canadian data
     * use OpenStreetMap data
