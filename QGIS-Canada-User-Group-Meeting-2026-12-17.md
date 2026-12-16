@@ -6,8 +6,8 @@
 * Runs in your browser, nothing to install: goto https://meet.osgeo.org/QGISCanada
 
 # Meeting Agenda
+* appoint meeting scribe/secretary for this meeting (to take minutes here on the GitHub wiki page)
 * Guest speaker: We will have the honour of welcoming **Narcélio de Sá from QGIS Brasil**, who has accepted to share his experience and advice on a variety of topics, including community management, events, user engagement, and partnerships (40 minutes).
-* appoint meeting scribe/secretary (to take minutes here on the GitHub wiki page, for this meeting)
 * Update on formal non-profit entity
 * Next meeting plans
 * Year summary and new year wishes!
