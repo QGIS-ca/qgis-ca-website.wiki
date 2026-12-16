@@ -35,6 +35,6 @@ _This page is dedicated to track the creation of the Not-for-profit entity of "Q
       >  - professional member
       > - community member
       > - student member
-      > *only the sustaining and professional members have the right to vote
+      > note: only the sustaining and professional members have the right to vote
 
 
