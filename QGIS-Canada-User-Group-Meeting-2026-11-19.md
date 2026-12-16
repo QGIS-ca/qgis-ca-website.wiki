@@ -8,7 +8,7 @@
 # Meeting Agenda
 * UQAM event summary
 * happy [PostGIS Day](https://postgisday.rocks/)!
-* QGIS Canada user group definition (legal status, type of members, comittees, rules and values, list of members)
+* QGIS Canada user group definition (legal status, type of members, committees, rules and values, list of members)
 * nominations for Board of QGIS Canada (diversity, responsibilities)
 * Overview of QGIS in Canada (who? where? what? why not?)
 * next meeting plans (guest speaker?)
@@ -18,5 +18,21 @@
 * Attendance
   * ...
 * Discussion Topics
-  * ...
+  * non-profit entity registration
+    * timeline: aim for first part of 2027
+    * diversity is important
+    * aim for representation across all territories and provinces
+  * potential committees
+    * communication
+    * education and training
+    * development
+    * ...
+  * would be great to have a map of members across Canada
+  * sponsorship
+    * Mike Fell wants to be a sponsor
+  * next meeting ideas
+    * maybe a guest speaker who has setup a regional QGIS user group before?
+  * Facebook & Instagram
+    * Erika Saavedra volunteer to lead
+  
   * Next meeting: 
