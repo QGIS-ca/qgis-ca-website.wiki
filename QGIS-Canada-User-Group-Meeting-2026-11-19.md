@@ -30,9 +30,13 @@
   * would be great to have a map of members across Canada
   * sponsorship
     * Mike Fell wants to be a sponsor
-  * next meeting ideas
-    * maybe a guest speaker who has setup a regional QGIS user group before?
   * Facebook & Instagram
     * Erika Saavedra volunteer to lead
+  * discussion on need to setup online training modules
+    * use Canadian data
+    * use OpenStreetMap data
+    * Guillermo Gonzalez volunteered to help setup the modules
+  * next meeting ideas
+    * maybe a guest speaker who has setup a regional QGIS user group before?
   
   * Next meeting: Thurs Dec 17
