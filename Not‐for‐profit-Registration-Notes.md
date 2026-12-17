@@ -24,6 +24,10 @@ _This page is dedicated to track the creation of the Not-for-profit entity of "Q
       5\. Courtney Edwards (BC)<br>
       6\. Jared Cunningham (ON)<br>
       7\. Eric Ortmayr (BC)<br>
+      8\. Jared Cunningham (ON)<br>
+      9\. Mike Fell (ON)<br>
+     10\. David Legris (BC)<br>
+     11\. Guillermo Gonzalez (ON)<br>
       ...
   * Decide on Minimum and Maximum Number of Directors
     * I entered in the draft submission
